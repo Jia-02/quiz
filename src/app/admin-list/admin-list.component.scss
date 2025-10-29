@@ -1,0 +1,37 @@
+.divCss1 {
+  height: 500px;
+  width: auto;
+  border: 1px solid black;
+}
+a{
+  cursor: pointer;
+  color: purple;
+  border-bottom: 1px solid purple;
+}
+
+button{
+  border: 0px;
+  background: none;
+  cursor: pointer;
+}
+
+.divCss2{
+  height: 120px;
+  width: auto;
+  border: 1px solid black;
+  border-radius: 40px;
+  display: flex;
+  align-items: center;
+  padding-left: 50px;
+  margin-bottom: 20px;
+}
+
+.btn1{
+  border: 1px solid black;
+  border-radius: 10px;
+  margin-left: 30px;
+}
+
+.btn1:hover{
+  background-color: rgb(180, 176, 176);
+}

@@ -1,0 +1,46 @@
+<nav mat-tab-nav-bar [tabPanel]="tabPanel">
+  @for (link of links; track link) {
+    @if(data){
+      @if(link.name != "問卷" && link.name != "題目" && link.name!= "回首頁"){
+        <a mat-tab-link
+        (click)="activeLink = link.name"
+        routerLink={{link.path}}
+        [active]="activeLink == link.name" disabled> {{link.name}} </a>
+      }@else {
+        @if(link.name == "回首頁"){
+          <a mat-tab-link
+          (click)="activeLink = link.name"
+          routerLink={{link.path}}
+          [active]="activeLink == link.name" (click)="home()"> {{link.name}} </a>
+        }@else {
+          <a mat-tab-link
+          (click)="activeLink = link.name"
+          routerLink={{link.path}}
+          [active]="activeLink == link.name"> {{link.name}} </a>
+        }
+      }
+    }
+    @else {
+      @if(link.name != "問卷" && link.name != "回首頁"){
+        <a mat-tab-link
+        (click)="activeLink = link.name"
+        routerLink={{link.path}}
+        [active]="activeLink == link.name" disabled> {{link.name}} </a>
+      }@else {
+        @if(link.name == "回首頁"){
+          <a mat-tab-link
+          (click)="activeLink = link.name"
+          routerLink={{link.path}}
+          [active]="activeLink == link.name" (click)="home()"> {{link.name}} </a>
+        }@else {
+          <a mat-tab-link
+          (click)="activeLink = link.name"
+          routerLink={{link.path}}
+          [active]="activeLink == link.name"> {{link.name}} </a>
+        }
+      }
+    }
+  }
+</nav>
+<mat-tab-nav-panel #tabPanel></mat-tab-nav-panel>
+<router-outlet></router-outlet>

@@ -1,0 +1,16 @@
+<div style="display: flex;">
+  <span style="flex:1 1 auto;"></span>
+  <div style="height: 500px; width: 400px; border: 1px solid black; margin-top: 50px;padding-left: 20px; padding-right: 20px;">
+    <h3>問卷名稱:<input type="text" [(ngModel)]="subject"></h3>
+    <h3>問卷說明:<input type="text" [(ngModel)]="content"></h3>
+    <h3>開始日期:<input type="Date" [(ngModel)]="sdate"></h3>
+    <h3>結束日期:<input type="Date" [(ngModel)]="edate"></h3>
+    <div style="display: flex;">
+      <span style="flex:1 1 auto;"></span>
+      @if(!flag){
+        <button (click)="next()">下一步</button>
+      }
+    </div>
+  </div>
+  <span style="flex:1 1 auto;"></span>
+</div>

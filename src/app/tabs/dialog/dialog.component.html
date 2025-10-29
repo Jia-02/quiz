@@ -1,0 +1,20 @@
+<mat-dialog-content>
+  <div>
+    題目:<input type="text" [(ngModel)]="questName">
+    種類:
+    <select [(ngModel)]="type">
+      <option value="s">單選</option>
+      <option value="m">多選</option>
+      <option value="t">文字</option>
+    </select>
+    必填:<input type="checkbox" [(ngModel)]="needed">
+  </div>
+  <br>
+  <input type="text" [(ngModel)]="option1"><br><br>
+  <input type="text" [(ngModel)]="option2">
+</mat-dialog-content>
+
+<mat-dialog-actions>
+  <button (click)="cancel()">取消</button>
+  <button (click)="add()">新增</button>
+</mat-dialog-actions>

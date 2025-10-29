@@ -1,0 +1,10 @@
+h3{
+  color: red;
+}
+button{
+  border-radius: 10px;
+  background: none;
+  &:hover{
+    background-color: rgb(154, 149, 149);
+  }
+}

@@ -1,0 +1,39 @@
+<div style="display: flex;">
+  <span style="flex:1 1 auto;"></span>
+  <div style="height: auto; width: 500px;">
+    <div class="divCss1">
+    <h5>{{data.id}}</h5>
+    <h5>{{data.subject}}</h5>
+    <h5>{{data.content}}</h5>
+    <h5>{{data.sdate}}</h5>
+    <h5>{{data.edate}}</h5>
+    </div>
+    <div class="divCss1">
+    <ol>
+    @for(data of data.quest;track data.id){
+      <!-- <h5>{{data.id}}</h5> -->
+      <li>{{data.questName}}</li>
+      <!-- <h5>{{data.type}}</h5>
+      <h5>{{data.need}}</h5> -->
+      @for(data1 of data.options; track data1){
+        @for(data2 of ans;track data2){
+          @if(data2 == data1.optionName){
+            {{data2}} <br>
+          }
+        }
+        <!-- <h5>{{data1.optionName}}</h5> -->
+        <!-- <h5>{{data1.code}}</h5> -->
+      }
+      <br>
+    }
+    </ol>
+    <div style="display: flex;">
+      <span style="flex:1 1 auto;"></span>
+      <button (click)="home()">上一頁</button>
+      <button (click)="submit()">預覽</button>
+    </div>
+    </div>
+  </div>
+  <span style="flex:1 1 auto;"></span>
+</div>
+
